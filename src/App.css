@@ -1,0 +1,23 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body{
+  background: grey;
+
+
+}
+
+h1{
+  text-shadow: 0 0 5px #FF0000;
+}
+
+button{
+  background: grey;
+  border: solid 2px rgb(52, 52, 75) ;
+  color: rgb(52, 52, 75);
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
